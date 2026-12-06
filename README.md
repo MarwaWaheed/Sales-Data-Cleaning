@@ -1,26 +1,34 @@
-# Data Cleaning Project Using Python
+# Sales Data Cleaning with Python
+
+A practical data preparation project that cleans a sales transactions dataset with Pandas and validates the result before further analysis.
 
 ## Project Overview
-This project focuses on cleaning and preparing a sales transactions dataset using Python and Pandas. The goal is to improve data quality and ensure the dataset is ready for further analysis and visualization.
 
-## Data Cleaning Steps
-- Inspected the dataset structure and data types.
-- Identified and handled missing values.
-- Removed duplicate records.
-- Converted the `Date` column to datetime format.
-- Removed extra spaces from text columns.
-- Checked for invalid values in `Age`, `Quantity`, `Rating`, and `Discount`.
-- Verified the uniqueness of transaction IDs.
-- Exported the cleaned dataset to a CSV file.
+The notebook inspects the source data, applies common data quality fixes, and exports a cleaned CSV file. The workflow is designed to make the records more consistent and ready for analysis in Python or Power BI.
 
-## Tools & Technologies
-- Python
-- Pandas
-- NumPy
-- Jupyter Notebook
+## Cleaning Workflow
 
-## Output
-The final output is a cleaned CSV file ready for further data analysis and visualization using tools such as Power BI or Python.
+- Inspect columns, data types, and sample records
+- Identify missing values and duplicate rows
+- Convert the transaction date to datetime
+- Trim extra spaces from text fields
+- Check values in age, quantity, rating, and discount fields
+- Verify transaction ID uniqueness
+- Export the cleaned dataset
+
+## Tools
+
+Python, Pandas, NumPy, Jupyter Notebook
+
+## Project Files
+
+- [Cleaning notebook](data_cleaning.ipynb)
+- [Example dataset](demo_data.csv)
+
+## Getting Started
+
+Open the notebook in Jupyter Notebook or Google Colab and run the cells in order. The notebook reads the included CSV file.
 
 ## Skills Demonstrated
-Data Cleaning, Data Preprocessing, Missing Value Handling, Duplicate Removal, Data Type Conversion, and Data Quality Validation.
+
+Data cleaning, missing-value handling, duplicate removal, type conversion, and data quality validation.
