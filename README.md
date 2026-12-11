@@ -27,7 +27,22 @@ Python, Pandas, NumPy, Jupyter Notebook
 
 ## Getting Started
 
-Open the notebook in Jupyter Notebook or Google Colab and run the cells in order. The notebook reads the included CSV file.
+1. Download [the notebook](data_cleaning.ipynb) and [the sample CSV](demo_data.csv) into the same folder.
+2. For a local run, install the dependencies with `python -m pip install jupyter pandas numpy`, then run `jupyter notebook` from that folder. If you use Google Colab, open the notebook and upload `demo_data.csv` to the session's working directory before running it.
+3. Run all the cells in order. The last cell writes `cleaned_data.csv` to the working directory. In Colab, download it from the Files panel.
+
+## Cleaning Results
+
+The saved notebook run on `demo_data.csv` shows:
+
+| Check | Before | After |
+| --- | ---: | ---: |
+| Rows | 133 | 130 |
+| Missing ages | 11 | 0 |
+| Missing payment methods | 5 | 0 |
+| Missing ratings | 11 | 0 |
+
+The notebook removed three duplicate rows and verified that the 130 remaining rows have unique transaction IDs.
 
 ## Skills Demonstrated
 
