@@ -1,4 +1,4 @@
-# Sales Data Cleaning with Python
+# Sales Transactions Data Cleaning with Python
 
 A practical data preparation project that cleans a sales transactions dataset with Pandas and validates the result before further analysis.
 
